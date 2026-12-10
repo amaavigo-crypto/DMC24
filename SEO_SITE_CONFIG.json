@@ -1,5 +1,5 @@
 {
-  "canonical_origin": "http://localhost:3000",
+  "canonical_origin": "http://192.168.1.18:3000",
   "page_types": {
     "about": "AboutPage",
     "about-puratech": "AboutPage",
